@@ -1,6 +1,7 @@
 """Grandma's funniest one-liner for a make.fun bounty.
 
 Her password security policy is a bingo hall announcement.
+Revised: kept it inside 120 characters, voice first.
 """
 import os
 
